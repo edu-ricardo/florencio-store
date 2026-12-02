@@ -11,7 +11,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/gitroomhq/postiz-app:v2.26.0@sha256:875e61ac5d0ac43c3dec78a78a7032dfb03d9a8c6d4936ebb18adb606cc207c5
+    image: ghcr.io/gitroomhq/postiz-app:v2.26.1@sha256:7db231e7a04a0ec8a39b37c1d38cfad70d73fee746148cbbecd86d235657ecdf
     restart: on-failure
     depends_on:
       postgres:
@@ -76,7 +76,7 @@ services:
   # visibilidade (sem o Elasticsearch do compose oficial, que pede ~1 GB de RAM)
   temporal-postgres:
     # Versão principal fixa, pelo mesmo motivo do banco do Postiz
-    image: postgres:16@sha256:07abc3f43c9395b0bdbbab36bc25ddb0e8d83cd4fcafb5fb7d6abe14ff156dd8
+    image: postgres:16@sha256:ce81150802644ddfac1db4da9e63be6f2a3818aa6ee98a7a28838aeea65dc37a
     restart: on-failure
     environment:
       POSTGRES_USER: temporal
