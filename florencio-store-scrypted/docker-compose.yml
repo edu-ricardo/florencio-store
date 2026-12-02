@@ -5,7 +5,7 @@ version: "3.7"
 services:
   server:
     # Variante NVIDIA (CUDA). A GPU é injetada pelo umbrelOS (permissions: GPU)
-    image: ghcr.io/koush/scrypted:v0.148.6-noble-nvidia@sha256:a95126d28a6a0565384380aff3095f240aeab03a7f540754340ccb0bf31f0f13
+    image: ghcr.io/koush/scrypted:v0.148.14-noble-nvidia@sha256:4eb8073c6586c3463f22191b983f4002b8a9a54c862dbf9798a2494c072b0222
     restart: on-failure
     network_mode: host
     environment:

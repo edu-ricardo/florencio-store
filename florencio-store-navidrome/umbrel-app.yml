@@ -2,7 +2,7 @@ manifestVersion: 1
 id: florencio-store-navidrome
 category: media
 name: Navidrome (HD externo)
-version: "0.64.2-r2"
+version: "0.65.0"
 tagline: Your music streaming server, reading the library from your external drive
 icon: https://raw.githubusercontent.com/edu-ricardo/florencio-store/main/florencio-store-navidrome/icon.png
 description: >-

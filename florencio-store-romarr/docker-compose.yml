@@ -8,7 +8,7 @@ services:
       APP_PORT: 6868
 
   server:
-    image: ghcr.io/blizzhacker/romarr:1.13.2@sha256:83aa20244b487b91461c756b9dcba8792e8b8b601094c8ac6c1018cf38a62dab
+    image: ghcr.io/blizzhacker/romarr:1.21.0@sha256:3627a5babce50f4c774ac0b1c57e2f2018c37472eafea21a5951c555c027af0f
     restart: on-failure
     environment:
       PUID: 1000
