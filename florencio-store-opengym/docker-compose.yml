@@ -11,7 +11,7 @@ services:
 
   # Baixa uma única vez as imagens/GIFs dos exercícios (~140 MB)
   media:
-    image: alpine/git:v2.54.1@sha256:2306e2b05ee0ef99f5d25b0779f645b24ae9f91ba187107503592fcdfe78da3a
+    image: alpine/git:v2.56.1@sha256:e4b3f90659bd0bb4f68a3ebbefe976ec5d7b65e9299ec7f11448ecb876b719ec
     restart: "no"
     volumes:
       - ${APP_DATA_DIR}/data/media/img:/out/img
@@ -31,7 +31,7 @@ services:
   api:
     # Alvo "coach" (Claude Agent SDK + Codex CLI), compilado do código oficial pelo
     # workflow .github/workflows/opengym-coach-image.yml deste repositório
-    image: ghcr.io/edu-ricardo/opengym-api-coach:1.4.5@sha256:7a3347150eb84aeb73c0a14af3fa36367d8269ddc964fe2c75fde713c74c6a8e
+    image: ghcr.io/edu-ricardo/opengym-api-coach:1.4.6@sha256:6497bbdc2a28283961208d9ebff67fe503d4e3a58f7f54c264f4b86512a067ce
     restart: on-failure
     # RP_ID / ORIGIN e opções ficam neste arquivo (editável pelo usuário)
     env_file:
@@ -50,7 +50,7 @@ services:
       - ${APP_DATA_DIR}/data/api:/data
 
   web:
-    image: ghcr.io/duartesantos8/opengym-web:1.4.5@sha256:e621677554302a0e1745e3b8c90acddc7d7149e118c4d683d51c13aa88f47d27
+    image: ghcr.io/duartesantos8/opengym-web:1.4.6@sha256:0090133859add25df7e53d707176071d10654bac4611ab57924430b76f6b0d53
     restart: on-failure
     depends_on:
       media:
