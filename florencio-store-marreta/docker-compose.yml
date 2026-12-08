@@ -16,7 +16,7 @@ services:
       - ${APP_DATA_DIR}/data/storage:/storage
 
   web:
-    image: ghcr.io/manualdousuario/marreta:3.0.5@sha256:30f2a34567b79b66da794b4b9423751bbbcd07ceff600d9f6a2d219e7e439362
+    image: ghcr.io/manualdousuario/marreta:3.0.7@sha256:b20d125fc319f332be405ede16e8ea27c5dbdcafa8f60dc378820e9252ba7af5
     restart: on-failure
     depends_on:
       permissions:
@@ -42,5 +42,5 @@ services:
 
   # Navegador headless usado para abrir as páginas
   browser:
-    image: lightpanda/browser:nightly@sha256:a416bfaab5d7b9c56f2b20633c6556bd5c111cb164bc137e7e4ecb44ba122bc3
+    image: lightpanda/browser:nightly@sha256:ca8320cdef9cb1ebe41cd2661d8cbb8a724a0c28ec36396abfa6a6ee1c3f9703
     restart: on-failure

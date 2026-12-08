@@ -11,7 +11,7 @@ folderAccess:
         targetPath: /romm/library
 category: media
 name: RomM
-version: "5.4.1"
+version: "5.5.2"
 tagline: Gerenciador de ROMs com a biblioteca na pasta que você escolher
 icon: https://raw.githubusercontent.com/edu-ricardo/florencio-store/main/florencio-store-romm/icon.svg
 description: >-

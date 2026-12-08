@@ -8,7 +8,7 @@ services:
       APP_PORT: 80
 
   app:
-    image: ghcr.io/themartz90/jellydash:1.19.0@sha256:097dcd897925d4f69db0041bff71352e8d41841081168bf88959f0b0354c79ed
+    image: ghcr.io/themartz90/jellydash:2.2.0@sha256:0003bdf0663e09dc61657a82d7096c889f262227588f7aec44033ecacaf5be59
     restart: on-failure
     # URL/token do Jellyfin e opções ficam neste arquivo (editável pelo usuário)
     env_file:

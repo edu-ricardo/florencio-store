@@ -11,7 +11,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/gitroomhq/postiz-app:v2.26.1@sha256:7db231e7a04a0ec8a39b37c1d38cfad70d73fee746148cbbecd86d235657ecdf
+    image: ghcr.io/gitroomhq/postiz-app:v2.26.2@sha256:0f9082b0f6f2d64baa779b625b844b35a3a7bd31b3453f1a30db41284f091087
     restart: on-failure
     depends_on:
       postgres:
@@ -44,7 +44,7 @@ services:
   postgres:
     # Tag só com a versão principal: o verificador de atualizações não a troca
     # (Postgres 18 não abre o banco do 17 sem migração)
-    image: postgres:17-alpine@sha256:f9cf3e1f0066f0eb0c48707d864f0ac5941e9ff454a072077d97a4d278d07d73
+    image: postgres:17-alpine@sha256:cc4e2396139bef278ab10859a6c70354cdf388d845381a01ca0aadce12f104c0
     restart: on-failure
     environment:
       POSTGRES_USER: postiz

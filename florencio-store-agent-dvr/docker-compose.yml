@@ -8,7 +8,7 @@ services:
       APP_PORT: 8090
 
   server:
-    image: ispysoftware/agentdvr:8.3.7.0@sha256:6164310950aba04ccdf6e54ec5eaf8c12d75c7a5707afafb28d9955f0c4fffa0
+    image: ispysoftware/agentdvr:8.4.1.0@sha256:fc93e64fdb93caf42f1bf1c8776556f27bf2f868686d331933acbd470384e821
     restart: on-failure
     stop_grace_period: 1m
     environment:
