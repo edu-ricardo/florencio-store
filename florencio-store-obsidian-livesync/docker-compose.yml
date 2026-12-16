@@ -4,7 +4,7 @@ version: "3.7"
 # do próprio CouchDB (Basic auth + CORS), que o login do Umbrel bloquearia.
 services:
   couchdb:
-    image: couchdb:3.5.3@sha256:3611ce43bd32fe2368997fd41ec6e7270ec8d84aa5fc13c9828e5b15fd6bafe8
+    image: couchdb:3.5.4@sha256:7a230ebf27b5889f263108ea3d3bb37ae3337302c4a40520ded6571690425214
     restart: on-failure
     ports:
       - 5984:5984

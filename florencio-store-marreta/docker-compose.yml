@@ -42,5 +42,5 @@ services:
 
   # Navegador headless usado para abrir as páginas
   browser:
-    image: lightpanda/browser:nightly@sha256:ca8320cdef9cb1ebe41cd2661d8cbb8a724a0c28ec36396abfa6a6ee1c3f9703
+    image: lightpanda/browser:nightly@sha256:bce534c935d5892179c8f8b03d901df84c8c44d9ea6a4e4e12ee240a64210fac
     restart: on-failure

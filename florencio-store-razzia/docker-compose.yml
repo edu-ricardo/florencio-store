@@ -11,7 +11,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   server:
-    image: ralex91/razzia:4.1.1@sha256:cb00ddad694222e72d97bddfba3e165e405c75213710117f775120c8a4fb6c0c
+    image: ralex91/razzia:4.1.2@sha256:b0488748858b2048512e1c4c93a8eaeb2553a652a59908efb8ae011d4b5156af
     restart: on-failure
     environment:
       MANAGER_PASSWORD: ${APP_PASSWORD}
